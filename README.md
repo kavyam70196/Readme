@@ -72,4 +72,63 @@
   </table>
 </p>
 
+
+## 📌 Pinned Projects
+
+| Project                                    | Description                                                               | 
+| ------------------------------------------ | ------------------------------------------------------------------------- | 
+| **Automatic-Timetable-Generator-using-AI** | AI system that generates conflict-free academic timetables automatically. | 
+| **TASK4-Real-Time-Chat-Application**       | Real-time messaging system using JavaScript for instant communication.    | 
+| **FUTURE_FS_03**                           | Backend project developed using PHP for full-stack learning tasks.        | 
+| **TASK5-Social-Media-Platform**            | A basic social media platform with posts and interaction features.        | 
+
+# 🚀 Featured Repositories
+
+## 📅 Automatic Timetable Generator using AI
+
+AI-powered system that automatically generates **conflict-free academic timetables**.
+
+![HTML](https://img.shields.io/badge/Language-HTML-orange?style=for-the-badge)
+
+🔗 Repository
+https://github.com/kavyam70196/Automatic-Timetable-Generator-using-AI
+
 ---
+
+## 💬 Real-Time Chat Application
+
+A **real-time messaging platform** that allows users to communicate instantly.
+
+![JavaScript](https://img.shields.io/badge/Language-JavaScript-yellow?style=for-the-badge)
+
+🔗 Repository
+https://github.com/kavyam70196/TASK4-Real-Time-Chat-Application
+
+---
+
+## 🌐 FUTURE_FS_03
+
+Backend development project created as part of **Full Stack learning tasks**.
+
+![PHP](https://img.shields.io/badge/Language-PHP-blue?style=for-the-badge)
+
+🔗 Repository
+https://github.com/kavyam70196/FUTURE_FS_03
+
+---
+
+## 📱 Social Media Platform
+
+A web application that simulates **basic social media interactions like posts and connections**.
+
+![HTML](https://img.shields.io/badge/Language-HTML-orange?style=for-the-badge)
+
+🔗 Repository
+https://github.com/kavyam70196/TASK5-Social-Media-Platform
+
+---
+
+
+
+⭐ Built with passion by **Kavya M**
+
