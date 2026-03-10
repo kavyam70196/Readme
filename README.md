@@ -88,7 +88,7 @@
 
 AI-powered system that automatically generates **conflict-free academic timetables**.
 
-![AI](https://img.shields.io/badge/Language-HTML-orange?style=for-the-badge)
+![AI](https://img.shields.io/badge/Technology-AI-purple?style=for-the-badge)
 
 🔗 Repository
 https://github.com/kavyam70196/Automatic-Timetable-Generator-using-AI
@@ -121,14 +121,10 @@ https://github.com/kavyam70196/FUTURE_FS_03
 
 A web application that simulates **basic social media interactions like posts and connections**.
 
-![AI](https://img.shields.io/badge/Language-HTML-orange?style=for-the-badge)
+![AI](https://img.shields.io/badge/Technology-AI-purple?style=for-the-badge)
 
 🔗 Repository
 https://github.com/kavyam70196/TASK5-Social-Media-Platform
 
 ---
-
-
-
-⭐ Built with passion by **Kavya M**
 
